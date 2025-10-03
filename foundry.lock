@@ -1,0 +1,14 @@
+{
+  "lib/forge-std": {
+    "tag": {
+      "name": "v1.10.0",
+      "rev": "8bbcf6e3f8f62f419e5429a0bd89331c85c37824"
+    }
+  },
+  "lib/infernet-sdk": {
+    "tag": {
+      "name": "v1.1.0",
+      "rev": "b183dc3d757c6f9a4efa65f0fb6564153ede1361"
+    }
+  }
+}
